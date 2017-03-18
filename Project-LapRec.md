@@ -1,4 +1,4 @@
-One of my projects is named LapRec shich is short for Laptop Recoveery, where an old laptop computer is no longer work and uneconomical to repair. This particular one has the screen intact, keyboard and mouse pad.
+One of my projects is named LapRec shich is short for Laptop Recoveery, where an old laptop computer is no longer working and uneconomical to repair. This particular one has the screen intact, keyboard and mouse pad.
 
 My idea is to recover as much as i can.
 First off i will look for a video driver board adaptor that i have seen on some websites, which has a video input to drive the screen.
